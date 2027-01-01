@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>صفحه‌ی نمونه</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #0f1115;
+      --fg: #e8eaed;
+      --muted: #9aa0a6;
+      --accent: #6ea8fe;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f8f9fa;
+        --fg: #1f2328;
+        --muted: #57606a;
+        --accent: #0969da;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      background: var(--bg);
+      color: var(--fg);
+      font-family: system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif;
+      line-height: 1.8;
+    }
+    main {
+      max-width: 560px;
+      text-align: center;
+    }
+    h1 {
+      font-size: clamp(1.6rem, 5vw, 2.4rem);
+      margin: 0 0 12px;
+    }
+    p {
+      margin: 0 0 24px;
+      color: var(--muted);
+    }
+    a.button {
+      display: inline-block;
+      padding: 10px 22px;
+      border-radius: 999px;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      transition: opacity .15s ease;
+    }
+    a.button:hover { opacity: .85; }
+    footer {
+      margin-top: 40px;
+      font-size: .85rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>سلام! سایت بالا اومد 🎉</h1>
+    <p>این یک صفحه‌ی استاتیک ساده است که روی سرویس رایگان میزبانی می‌شود.</p>
+    <a class="button" href="https://github.com" target="_blank" rel="noopener">یک دکمه‌ی نمونه</a>
+    <footer>ساخته‌شده با HTML و CSS خالص</footer>
+  </main>
+</body>
+</html>

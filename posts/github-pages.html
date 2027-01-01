@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>راه‌اندازی سایت استاتیک روی GitHub Pages | مهدی‌اسکریپت</title>
+  <meta name="description" content="از ساخت ریپو تا اتصال دامنه‌ی اختصاصی و فعال‌کردن HTTPS روی GitHub Pages.">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark">م</span>
+        <span>مهدی‌اسکریپت</span>
+      </a>
+      <nav class="nav">
+        <a href="../index.html">خانه</a>
+        <a href="../index.html#posts">نوشته‌ها</a>
+        <a href="../index.html#about">درباره</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="article">
+      <a class="back-link" href="../index.html">→ بازگشت به همه‌ی نوشته‌ها</a>
+
+      <h1>راه‌اندازی سایت استاتیک روی GitHub Pages</h1>
+      <div class="article-meta">
+        <time datetime="2026-12-28">۷ دی ۱۴۰۵</time>
+        <span class="tag">گیت‌هاب</span>
+        <span>۳ دقیقه مطالعه</span>
+      </div>
+
+      <div class="article-body">
+        <p>GitHub Pages یکی از ساده‌ترین راه‌ها برای میزبانی رایگان یه سایت استاتیکه. فقط کافیه فایل‌ها رو تو یه ریپوی عمومی بذاری و از تنظیمات ریپو، Pages رو فعال کنی.</p>
+
+        <h2>قدم‌های اصلی</h2>
+        <ol>
+          <li>ساخت ریپوی عمومی (مثلاً <code>static-site</code>)</li>
+          <li>گذاشتن فایل <code>index.html</code> در ریشه‌ی ریپو</li>
+          <li>فعال‌کردن Pages از مسیر Settings → Pages روی برنچ <code>main</code></li>
+        </ol>
+
+        <p>بعد از چند دقیقه سایت روی آدرس زیر بالا میاد:</p>
+
+        <pre><code>https://&lt;username&gt;.github.io/static-site/</code></pre>
+
+        <h2>اتصال دامنه‌ی اختصاصی</h2>
+        <p>برای دامنه‌ی اختصاصی، کافیه رکوردهای DNS رو به IPهای گیت‌هاب اشاره بدی و یه فایل <code>CNAME</code> هم تو ریپو بذاری. بعدش گیت‌هاب خودش گواهی HTTPS رو صادر می‌کنه.</p>
+
+        <blockquote>
+          اگه بعد از تنظیم DNS سایت باز نشد، اول DNS رو با ابزارهایی مثل <code>dig</code> چک کن؛ معمولاً مشکل از کش DNS هست نه خود گیت‌هاب.
+        </blockquote>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© ۱۴۰۵ مهدی‌اسکریپت — همه‌ی حقوق محفوظ است.</span>
+      <span>ساخته‌شده با ❤️ و HTML/CSS خالص</span>
+    </div>
+  </footer>
+
+</body>
+</html>

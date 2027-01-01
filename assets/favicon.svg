@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="16" fill="#2563eb"/>
-  <text x="32" y="43" font-family="Tahoma, sans-serif" font-size="30" font-weight="700" text-anchor="middle" fill="#fff">م</text>
+  <rect width="64" height="64" rx="20" fill="#5B3DF5"/>
+  <circle cx="48" cy="16" r="6" fill="#FFD44D"/>
+  <text x="30" y="45" font-family="Tahoma, sans-serif" font-size="32" font-weight="700" text-anchor="middle" fill="#FFFFFF">م</text>
 </svg>
